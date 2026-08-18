@@ -1,0 +1,6 @@
+# dsh-knowledge bundle layer: mount the host plugin row. The host half
+# (lib/index.js) registers the kb_* tools and the system-prompt section;
+# no client half in phase 1.
+- insert:
+    - id: dsh-knowledge
+      name: dsh-knowledge

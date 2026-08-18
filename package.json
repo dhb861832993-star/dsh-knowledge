@@ -1,0 +1,59 @@
+{
+  "name": "dsh-knowledge",
+  "description": "Local knowledge base for DeepSeek Harness: index markdown / text / code / web pages into a zero-dependency SQLite FTS5 store, retrieve snippets with sources, distill session experiences — tools kb_add, kb_add_url, kb_search, kb_stats, kb_list, kb_remember, kb_ingest_session, kb_experiences + interactive Web panel (kbquery fence).",
+  "version": "0.2.1",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib/index.js",
+    "lib/client.js",
+    "lib/session-log.js",
+    "lib/clip.js",
+    "cordis.patch.yml",
+    "README.md",
+    "SKILL.md",
+    "LICENSE"
+  ],
+  "license": "MIT",
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "dsh-plugin",
+    "plugin",
+    "knowledge-base",
+    "rag",
+    "fts5",
+    "sqlite",
+    "search",
+    "memory",
+    "web-clipper",
+    "experience"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dhb861832993-star/dsh-knowledge.git"
+  },
+  "homepage": "https://github.com/dhb861832993-star/dsh-knowledge#readme",
+  "bugs": {
+    "url": "https://github.com/dhb861832993-star/dsh-knowledge/issues"
+  },
+  "dependencies": {},
+  "devDependencies": {},
+  "scripts": {
+    "test": "node scripts/selftest.mjs"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "inject": [],
+      "platform": "web"
+    }
+  }
+}
